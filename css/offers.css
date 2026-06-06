@@ -81,6 +81,9 @@
   .card {
     width: 588px;
   }
+  .offers-cards .card {
+    width: calc(50% - 12px);
+  }
 }
 
 @media screen and (min-width: 1920px) {
